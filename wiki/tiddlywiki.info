@@ -11,7 +11,8 @@
     "tiddlywiki/highlight",
     "tiddlywiki/katex",
     "nikorion/font-manager",
-    "nikorion/detect-language"
+    "nikorion/detect-language",
+    "nikorion/dev-lingo"
   ],
   "themes": [
     "tiddlywiki/vanilla"

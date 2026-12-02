@@ -5,49 +5,49 @@ modifier: nikorion
 title: Playground
 type: text/vnd.tiddlywiki
 
-<<detect-language-lingo "Playground/Intro">>
+<<dev-lingo "Playground/Intro">>
 
-<<detect-language-lingo "Playground/BasicHeading" mode="block">>
+<<dev-lingo "Playground/BasicHeading" mode="block">>
 
-<<detect-language-lingo "Playground/BasicBody">>
+<<dev-lingo "Playground/BasicBody">>
 
 <<dyntable filter:"[tag[Demo Task]]" fields:"title status priority due-date tags" stateTiddler:"Playground/basic" editButton:"no"
 class="table-borderless table-lines thead-dark table-tight table-rounded-3 table-sides table-center text-center">>
 
-<<detect-language-lingo "Playground/EditableHeading" mode="block">>
+<<dev-lingo "Playground/EditableHeading" mode="block">>
 
-<<detect-language-lingo "Playground/EditableBody">>
+<<dev-lingo "Playground/EditableBody">>
 
 <<dyntable filter:"[tag[Demo Task]]" fields:"nk-checkbox nk-expand title status priority due-date nk-clone nk-delete" pagination:"yes" caption:"Demo tasks" stateTiddler:"Playground/editable">>
 
-<<detect-language-lingo "Playground/FooterHeading" mode="block">>
+<<dev-lingo "Playground/FooterHeading" mode="block">>
 
-<<detect-language-lingo "Playground/FooterBody">>
+<<dev-lingo "Playground/FooterBody">>
 
 <<dyntable filter:"[tag[Demo Task]]" fields:"title priority" sortType:"number" footer:"sum average:1 min max" stateTiddler:"Playground/footer">>
 
-<<detect-language-lingo "Playground/AverageMedianHeading" mode="block">>
+<<dev-lingo "Playground/AverageMedianHeading" mode="block">>
 
-<<detect-language-lingo "Playground/AverageMedianBody">>
+<<dev-lingo "Playground/AverageMedianBody">>
 
-<<detect-language-lingo "Playground/AverageBetter">>
+<<dev-lingo "Playground/AverageBetter">>
 
 <<dyntable filter:"[tag[Demo Expense]]" fields:"title amount" sortType:"number" footer:"sum average:1 median:1" stateTiddler:"Playground/expenses">>
 
-<<detect-language-lingo "Playground/MedianBetter">>
+<<dev-lingo "Playground/MedianBetter">>
 
 <<dyntable filter:"[tag[Demo Ticket]]" fields:"title hours" sortType:"number" footer:"average:1 median:1" stateTiddler:"Playground/tickets">>
 
-<<detect-language-lingo "Playground/ReliableHeading" mode="block">>
+<<dev-lingo "Playground/ReliableHeading" mode="block">>
 
-<<detect-language-lingo "Playground/ReliableBody">>
+<<dev-lingo "Playground/ReliableBody">>
 
 <<dyntable filter:"[tag[Demo Ticket]]" fields:"title hours" sortType:"number" footer:"average:1 median:1 min max" stateTiddler:"Playground/reliable">>
 
-<<detect-language-lingo "Playground/ReliableFooterNote">>
+<<dev-lingo "Playground/ReliableFooterNote">>
 
-<<detect-language-lingo "Playground/GradesHeading" mode="block">>
+<<dev-lingo "Playground/GradesHeading" mode="block">>
 
-<<detect-language-lingo "Playground/GradesBody">>
+<<dev-lingo "Playground/GradesBody">>
 
 <<dyntable filter:"[tag[Demo Student]]" fields:"title grade-maths" sortType:"number" footer:"average:1@grade-maths median max" stateTiddler:"Playground/grades">>
