@@ -1,8 +1,6 @@
 {
   "description": "TW-Dynamic-Table development wiki",
   "plugins": [
-    "tiddlywiki/filesystem",
-    "tiddlywiki/tiddlyweb",
     "nikorion/dyntable",
     "nikorion/plugin-info-tree",
     "nikorion/tiny-bootstrap",
