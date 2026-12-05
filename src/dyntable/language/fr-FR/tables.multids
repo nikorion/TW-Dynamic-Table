@@ -1,9 +1,9 @@
 title: $:/plugins/nikorion/dyntable/language/fr-FR/
 
-Tables/Select: Sélectionner...
+Tables/Select: Sélectionner…
 Tables/EmptyMessage: le filtre fourni est vide
-Tables/Error/NoColumns: `<<dyntable>>` : indiquer les colonnes avec `fields` ou `indexes`.
-Tables/Error/BothColumns: `<<dyntable>>` : utiliser `fields` ou `indexes`, pas les deux.
+Tables/Error/NoColumns: `<<dyntable>>` : indiquer les colonnes avec `fields` ou `indexes`.
+Tables/Error/BothColumns: `<<dyntable>>` : utiliser `fields` ou `indexes`, pas les deux.
 
 Tables/Column/title: Titre
 Tables/Column/text: Texte
@@ -47,14 +47,14 @@ Tables/Rename/Confirm: renommer
 Tables/Rename/Cancel: annuler
 Tables/Rename/ExistsWarning: un tiddler porte déjà ce titre, choisissez-en un autre
 Tables/Title/CaptionShown: Valeur du champ 'caption' affichée
-Tables/Title/CaptionTooltip: titre réel :
+Tables/Title/CaptionTooltip: titre réel :
 Tables/Checkbox/RecordTooltip: marquer cet enregistrement comme fait
 
 Tables/Delete/RecordTooltip: supprimer cet enregistrement ou le mettre à la corbeille
 
-Tables/Warning/MixedTypes: ''Danger'' : tableau dynamique éditable construit à partir d'index sur des tiddlers de types hétérogènes.
-Tables/Warning/DismissTooltip: Ignorer l'alerte et poursuivre avec la sélection actuelle !
-Tables/Warning/WrongTypes: Tiddlers de type incorrect :
+Tables/Warning/MixedTypes: ''Danger'' : tableau dynamique éditable construit à partir d’index sur des tiddlers de types hétérogènes.
+Tables/Warning/DismissTooltip: Ignorer l’alerte et poursuivre avec la sélection actuelle !
+Tables/Warning/WrongTypes: Tiddlers de type incorrect :
 Tables/Warning/TypeLabel: type
 
 Tables/Pagination/Prev: Préc.
