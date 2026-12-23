@@ -1,0 +1,53 @@
+created: 20260919000020172
+creator: nikorion
+modified: 20260919000244745
+modifier: nikorion
+title: Demo
+type: text/vnd.tiddlywiki
+
+<<dev-lingo "Demo/Intro">>
+
+<<dev-lingo "Demo/BasicHeading" mode="block">>
+
+<<dev-lingo "Demo/BasicBody">>
+
+<<dyntable filter:"[tag[Demo Task]]" fields:"title status priority due-date tags" stateTiddler:"Demo/basic" editButton:"no"
+class="table-borderless table-lines thead-dark table-tight table-rounded-3 table-sides table-center text-center">>
+
+<<dev-lingo "Demo/EditableHeading" mode="block">>
+
+<<dev-lingo "Demo/EditableBody">>
+
+<<dyntable filter:"[tag[Demo Task]]" fields:"nk-checkbox nk-expand title status priority due-date nk-clone nk-delete" pagination:"yes" caption:"Demo tasks" stateTiddler:"Demo/editable">>
+
+<<dev-lingo "Demo/FooterHeading" mode="block">>
+
+<<dev-lingo "Demo/FooterBody">>
+
+<<dyntable filter:"[tag[Demo Task]]" fields:"title priority" sortType:"number" footer:"sum average:1 min max" stateTiddler:"Demo/footer">>
+
+<<dev-lingo "Demo/AverageMedianHeading" mode="block">>
+
+<<dev-lingo "Demo/AverageMedianBody">>
+
+<<dev-lingo "Demo/AverageBetter">>
+
+<<dyntable filter:"[tag[Demo Expense]]" fields:"title amount" sortType:"number" footer:"sum average:1 median:1" stateTiddler:"Demo/expenses">>
+
+<<dev-lingo "Demo/MedianBetter">>
+
+<<dyntable filter:"[tag[Demo Ticket]]" fields:"title hours" sortType:"number" footer:"average:1 median:1" stateTiddler:"Demo/tickets">>
+
+<<dev-lingo "Demo/ReliableHeading" mode="block">>
+
+<<dev-lingo "Demo/ReliableBody">>
+
+<<dyntable filter:"[tag[Demo Ticket]]" fields:"title hours" sortType:"number" footer:"average:1 median:1 min max" stateTiddler:"Demo/reliable">>
+
+<<dev-lingo "Demo/ReliableFooterNote">>
+
+<<dev-lingo "Demo/GradesHeading" mode="block">>
+
+<<dev-lingo "Demo/GradesBody">>
+
+<<dyntable filter:"[tag[Demo Student]]" fields:"title grade-maths" sortType:"number" footer:"average:1@grade-maths median max" stateTiddler:"Demo/grades">>

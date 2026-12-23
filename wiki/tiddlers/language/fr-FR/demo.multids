@@ -1,4 +1,4 @@
-title: $:/nikorion/language/fr-FR/Playground/
+title: $:/nikorion/language/fr-FR/Demo/
 
 Intro: Exemples concrets de la macro `<<dyntable>>` sur les trois tiddlers `Demo Task`. Chaque tableau a son propre `stateTiddler`, donc leur mode édition, tri et pagination restent indépendants.
 BasicHeading: ! Tableau simple
