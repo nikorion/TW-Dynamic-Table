@@ -24,6 +24,8 @@ pnpm dev     # dev wiki + hot reload; the URL (random free port) is printed on s
 pnpm build   # dist/TW-Dynamic-Table-Plugin.json + docs/ (demo wiki, published by CI)
 ```
 
+The dev wiki takes the Folio theme from the local sources of [TW-Themes](https://github.com/nikorion/TW-Themes). The demo does not hold it: it loads the published theme when it opens (`demo/online-theme.tid`), and opens with Vanilla if it cannot.
+
 ## Extending from another plugin
 
 Dynamic Table knows no field but the core's. Another plugin teaches it about its own fields by tagging tiddlers, which the table collects with `[all[shadows+tiddlers]tag[…]]` — nothing to change here, and nothing happens when that plugin is absent:
