@@ -8,6 +8,10 @@
     "tiddlywiki/highlight",
     "tiddlywiki/katex",
     "nikorion/font-manager",
+    "nikorion/folio",
+    "nikorion/palettes",
+    "nikorion/fonts",
+    "nikorion/scroll-layout",
     "nikorion/detect-language",
     "nikorion/dev-lingo"
   ],
