@@ -1,6 +1,6 @@
 {
   "name": "tw-dynamic-table",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "TiddlyWiki plugin providing an editable, sortable, paginated Dynamic Table macro",
   "private": true,
   "type": "module",

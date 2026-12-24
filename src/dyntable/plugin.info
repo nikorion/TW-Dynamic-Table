@@ -3,7 +3,7 @@
 	"name": "Dynamic Table",
 	"description": "Dynamic Table: editable, sortable, paginated HTML tables from a filter",
 	"author": "nikorion",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"stability": "STABILITY_1_EXPERIMENTAL",
 	"core-version": ">=5.3.5",
 	"list": "readme license history",

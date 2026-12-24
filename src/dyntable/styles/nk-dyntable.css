@@ -87,7 +87,7 @@ button.nk-dyntable-sort-svg > svg { text-shadow: none; fill:#000000; height:10px
   cell with a border-top but no border-bottom of its own — fine for the grid as a whole, but it
   makes a cell's own top/bottom clearance uneven. Scoped to this table only: give every cell its
   own border on BOTH sides, so its own box is symmetric and padding can add the same 1px on both. */
-.nk-dyntable-container tbody td { border-bottom: 1px solid #ddd; padding-top: 1px; padding-bottom: 1px; }
+.nk-dyntable-container tbody td { border-bottom: 1px solid var(--tpc-table-border, #ddd); padding-top: 1px; padding-bottom: 1px; }
 
 
 /* -- pagination --*/

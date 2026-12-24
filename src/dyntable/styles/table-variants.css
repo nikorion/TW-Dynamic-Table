@@ -36,11 +36,11 @@
 
 /* Table lines — use with table-borderless for abbreviations and two-column layouts */
 .table-lines thead td, .table-lines th {
-  border-bottom: 2px solid #dddddd;
+  border-bottom: 2px solid var(--tpc-table-border, #ddd);
   background-color: unset;
 }
 .table-lines td {
-  border-bottom: 1px solid #dddddd;
+  border-bottom: 1px solid var(--tpc-table-border, #ddd);
   background-color: unset;
 }
 
@@ -175,12 +175,12 @@ table.tfoot-light tfoot tr td { background-color: #f8f9fa; color: #212529; }
 
 /* Side borders — vertical rules on the far left and far right of the body rows only
    (use with table-borderless, like table-lines) */
-table.table-sides tbody tr > :first-child { border-left: 1px solid #dddddd; }
-table.table-sides tbody tr > :last-child { border-right: 1px solid #dddddd; }
+table.table-sides tbody tr > :first-child { border-left: 1px solid var(--tpc-table-border, #ddd); }
+table.table-sides tbody tr > :last-child { border-right: 1px solid var(--tpc-table-border, #ddd); }
 
 /* table-lines also separates the footer rows (calculations, pagination) from one another;
    the selector is specific enough to beat .nk-dyntable-footer tr td { border: none } */
-table.table-lines tfoot tr:not(:last-child) > td { border-bottom: 1px solid #dddddd; }
+table.table-lines tfoot tr:not(:last-child) > td { border-bottom: 1px solid var(--tpc-table-border, #ddd); }
 
 /* pagination row inside a coloured footer: inherit the tfoot-* colours instead of the palette's
    header background / foreground (light select on a dark footer) */
