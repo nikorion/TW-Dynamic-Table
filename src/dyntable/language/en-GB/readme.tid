@@ -82,18 +82,7 @@ The record editor used in expanded/edit mode (simple text box vs. the main Tiddl
 
 ! Styling the table (`class=`)
 
-`class=` on `<<dyntable>>` takes any CSS class, including the Bootstrap-style utility classes shipped by [[Shiraz|https://github.com/kookma/TW-Shiraz]] (`styles/bs/`) or, without Shiraz, by [[TW-Tiny-Bootstrap|https://github.com/nikorion/TW-Tiny-Bootstrap]] alone (same classes, self-disables if Shiraz is present — so if both are installed, Shiraz's own CSS wins and Tiny Bootstrap stays inactive).
-
-|!Group |!Example classes |!What it does |
-|Sizing |`w-100`, `w-50`, `h-auto` |width/height as a % of the container, or `auto` |
-|Spacing |`m-3`, `mt-0`, `p-2`, `gap-1` |margin/padding/gap on a 0–5 scale |
-|Borders |`border`, `border-primary`, `border-2` |add a border, colour it, set its thickness |
-|Rounded corners |`rounded`, `rounded-circle`, `rounded-pill` |round the corners of elements inside a cell (images, badges…); no effect on the `<table>` itself (`border-collapse`) |
-|Text / background colour |`text-danger`, `bg-success-subtle`, `text-bg-warning` |semantic colours (primary, success, danger…), full or "subtle" strength |
-|Text alignment / effects |`text-center`, `text-truncate`, `text-uppercase` |align, truncate with an ellipsis, change case |
-|Shadows / float |`shadow-sm`, `float-end`, `clearfix` |drop shadow, float a cell/element, clear floats |
-
-Full class list: TW-Tiny-Bootstrap's [[readme|https://github.com/nikorion/TW-Tiny-Bootstrap]] or the [[Bootstrap 5.3 utility docs|https://getbootstrap.com/docs/5.3/utilities/]].
+`class=` on `<<dyntable>>` takes any CSS class: the table variants below, a class of the theme or of another plugin, or one from your own stylesheet. [[TW-Components|https://github.com/nikorion/TW-Components]] brings two that suit a table: `text-center` centres the cells, `w-50` or `w-100` sets the width of the table.
 
 Table-specific variants ship built into this plugin (no dependency), ported from Shiraz's `styles/tables.css`:
 

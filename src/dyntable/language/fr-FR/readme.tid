@@ -82,18 +82,7 @@ L’éditeur utilisé en mode édition/déplié (simple zone de texte ou éditeu
 
 ! Styliser le tableau (`class=`)
 
-`class=` de `<<dyntable>>` accepte n’importe quelle classe CSS, y compris les classes utilitaires façon Bootstrap fournies par [[Shiraz|https://github.com/kookma/TW-Shiraz]] (`styles/bs/`) ou, sans Shiraz, par [[TW-Tiny-Bootstrap|https://github.com/nikorion/TW-Tiny-Bootstrap]] seul (mêmes classes, s’auto-désactive si Shiraz est présent — donc si les deux sont installés, c’est le CSS de Shiraz qui prime et Tiny Bootstrap reste inactif).
-
-|!Groupe |!Classes exemple |!Effet |
-|Dimensions |`w-100`, `w-50`, `h-auto` |largeur/hauteur en % du conteneur, ou `auto` |
-|Marges / espacement |`m-3`, `mt-0`, `p-2`, `gap-1` |marge/padding/espacement sur une échelle 0–5 |
-|Bordures |`border`, `border-primary`, `border-2` |ajoute une bordure, la colore, règle son épaisseur |
-|Coins arrondis |`rounded`, `rounded-circle`, `rounded-pill` |arrondit les coins d’éléments dans une cellule (images, badges…) ; sans effet sur le `<table>` lui-même (`border-collapse`) |
-|Couleurs texte / fond |`text-danger`, `bg-success-subtle`, `text-bg-warning` |couleurs sémantiques (primary, success, danger…), pleines ou « subtle » |
-|Alignement / effets de texte |`text-center`, `text-truncate`, `text-uppercase` |aligne, tronque avec une ellipse, change la casse |
-|Ombres / flottement |`shadow-sm`, `float-end`, `clearfix` |ombre portée, fait flotter une cellule/un élément, annule le flottement |
-
-Liste complète des classes : le [[readme|https://github.com/nikorion/TW-Tiny-Bootstrap]] de TW-Tiny-Bootstrap ou la [[documentation des utilitaires Bootstrap 5.3|https://getbootstrap.com/docs/5.3/utilities/]].
+`class=` de `<<dyntable>>` accepte n’importe quelle classe CSS : les variantes de tableau ci-dessous, une classe du thème ou d’un autre plugin, ou une classe de votre propre feuille de style. [[TW-Components|https://github.com/nikorion/TW-Components]] en apporte deux utiles à un tableau : `text-center` centre les cellules, `w-50` ou `w-100` règle la largeur du tableau.
 
 Des variantes spécifiques aux tableaux sont livrées directement dans ce plugin (aucune dépendance), portées depuis `styles/tables.css` de Shiraz :
 

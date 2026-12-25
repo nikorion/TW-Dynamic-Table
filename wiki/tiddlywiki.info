@@ -3,7 +3,6 @@
   "plugins": [
     "nikorion/dyntable",
     "nikorion/plugin-info-tree",
-    "nikorion/tiny-bootstrap",
     "nikorion/math",
     "tiddlywiki/highlight",
     "tiddlywiki/katex",
