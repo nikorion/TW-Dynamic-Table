@@ -12,7 +12,7 @@ type: text/vnd.tiddlywiki
 <<dev-lingo "Demo/BasicBody">>
 
 <<dyntable filter:"[tag[Demo Task]]" fields:"title status priority due-date tags" stateTiddler:"Demo/basic" editButton:"no"
-class="table-borderless table-lines thead-dark table-tight table-rounded-3 table-sides table-center">>
+class="table-borderless table-lines thead-dark table-tight table-rounded-3 table-sides table-center text-center">>
 
 <<dev-lingo "Demo/EditableHeading" mode="block">>
 
